@@ -39,7 +39,7 @@ class FaceLivenessFrontEnd(Construct):
                                         status=amplify2.RedirectStatus.REWRITE
                                     )],
                                     source_code_provider=amplify2.GitHubSourceCodeProvider(
-                                        owner="your-senpaii",  # Correct GitHub username
+                                        owner="your-senpaii",  # Your GitHub username
                                         repository="amazon-rekognition-face-liveness-demo",
                                         oauth_token=core.SecretValue.secrets_manager("github-token")  # You'll need to create this secret
                                     )
